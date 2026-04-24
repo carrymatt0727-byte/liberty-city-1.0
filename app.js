@@ -58,3 +58,48 @@ document.querySelectorAll('.nav-link').forEach(link => {
     link.classList.add('active');
   }
 });
+
+// Contact Form Submission
+const contactForm = document.getElementById('contactForm');
+const result = document.getElementById('result');
+
+if (contactForm) {
+  contactForm.addEventListener('submit', function(e) {
+    e.preventDefault();
+    const formData = new FormData(contactForm);
+    const object = Object.fromEntries(formData);
+    const json = JSON.stringify(object);
+    result.innerHTML = "正在發送訊息...";
+
+    fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+                'Accept': 'application/json'
+            },
+            body: json
+        })
+        .then(async (response) => {
+            let json = await response.json();
+            if (response.status == 200) {
+                result.innerHTML = "✅ 訊息已成功發送！我們會盡快聯絡您。";
+                result.style.color = "var(--orange)";
+                contactForm.reset();
+            } else {
+                console.log(response);
+                result.innerHTML = "❌ 發送失敗：" + json.message;
+                result.style.color = "var(--red)";
+            }
+        })
+        .catch(error => {
+            console.log(error);
+            result.innerHTML = "⚠️ 發生錯誤，請稍後再試。";
+            result.style.color = "var(--red)";
+        })
+        .then(function() {
+            setTimeout(() => {
+                result.innerHTML = "";
+            }, 5000);
+        });
+  });
+}

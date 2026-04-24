@@ -184,13 +184,16 @@
         </div>
       </div>
       <div class="contact-form-wrapper">
-        <form class="contact-form" action="https://formspree.io/f/carry.matt0727@gmail.com" method="POST">
+        <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" id="contactForm">
+          <!-- 這裡填入您的 Access Key -->
+          <input type="hidden" name="access_key" value="b5c99d55-d886-4ef0-a829-3d55d550c452">
           <div class="form-row">
-            <input type="text" name="名稱" placeholder="您的名稱" required>
-            <input type="email" name="電子郵件" placeholder="電子郵件" required>
+            <input type="text" name="name" placeholder="您的名稱" required>
+            <input type="email" name="email" placeholder="電子郵件" required>
           </div>
-          <textarea name="留言內容" placeholder="您想說的話..." rows="5" required></textarea>
+          <textarea name="message" placeholder="您想說的話..." rows="5" required></textarea>
           <button type="submit" class="btn btn-primary">發送訊息</button>
+          <div id="result" style="margin-top: 15px; font-size: 14px; text-align: center;"></div>
         </form>
       </div>
     </div>
