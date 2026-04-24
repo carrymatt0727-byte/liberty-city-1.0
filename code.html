@@ -3,14 +3,33 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>自由州法典 | 自由州 Liberty State</title>
-  <meta name="description" content="自由州官方法典，包含刑事、交通、行政等多項法律條文。" />
+  <title>自由州法典 v1.0 | 自由州 Liberty State</title>
+  <meta name="description" content="自由州官方正式法典 v1.0。包含總則、分則（11大章節）及附則。" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Oswald:wght@300;400;500;600;700&family=Noto+Sans+TC:wght@300;400;500;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
+  <style>
+    .law-meta { background: var(--dark2); padding: 20px; border: 1px solid var(--orange); margin-bottom: 30px; border-radius: 8px; font-family: var(--font-mono); font-size: 14px; color: var(--gold); }
+    .law-meta p { margin-bottom: 5px; }
+    .preface { border-left: 4px solid var(--gold); padding-left: 20px; margin-bottom: 40px; font-style: italic; color: var(--text-dim); }
+    .general-section { margin-bottom: 50px; }
+    .definition-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 15px; margin-top: 20px; }
+    .definition-item { background: var(--dark3); padding: 15px; border-radius: 6px; border: 1px solid rgba(255,255,255,0.05); }
+    .definition-item strong { color: var(--orange); display: block; margin-bottom: 5px; }
+    .sub-article { margin-left: 20px; font-size: 13px; color: var(--text-dim); border-left: 1px dashed rgba(232,118,10,0.3); padding-left: 15px; margin-top: 10px; }
+  </style>
 </head>
 <body>
+  <!-- News Ticker -->
+  <div class="news-ticker">
+    <div class="news-content">
+      <span>✦ 自由州法典 v1.0 正式發佈：維持秩序，守護正義 ✦</span>
+      <span>✦ 法律提醒：所有市民必須遵守自由州政府規定 ✦</span>
+      <span>✦ 法律提醒：所有市民必須遵守自由州政府規定 ✦</span>
+    </div>
+  </div>
+
   <nav class="navbar" id="navbar">
     <div class="nav-container">
       <a href="index.html" class="nav-logo">
@@ -23,122 +42,204 @@
         <a href="city.html" class="nav-link">城市背景</a>
         <a href="code.html" class="nav-link active">法典</a>
         <a href="rules.html" class="nav-link">伺服器規則</a>
-        <a href="https://discord.gg/libertystaterp" class="nav-link discord-btn" target="_blank">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.317 4.37a19.791 19.791 0 0 0-4.885-1.515.074.074 0 0 0-.079.037c-.21.375-.444.864-.608 1.25a18.27 18.27 0 0 0-5.487 0 12.64 12.64 0 0 0-.617-1.25.077.077 0 0 0-.079-.037A19.736 19.736 0 0 0 3.677 4.37a.07.07 0 0 0-.032.027C.533 9.046-.32 13.58.099 18.057.1 18.081.118 18.103.137 18.116a19.916 19.916 0 0 0 6.002 2.993.078.078 0 0 0 .084-.026c.462-.63.874-1.295 1.226-1.994a.076.076 0 0 0-.041-.106 13.107 13.107 0 0 1-1.872-.892.077.077 0 0 1-.008-.128 10.2 10.2 0 0 0 .372-.292.074.074 0 0 1 .077-.01c3.928 1.793 8.18 1.793 12.062 0a.074.074 0 0 1 .078.01c.12.098.246.198.373.292a.077.077 0 0 1-.006.127 12.299 12.299 0 0 1-1.873.892.077.077 0 0 0-.041.107c.36.698.772 1.362 1.225 1.993a.076.076 0 0 0 .084.028 19.839 19.839 0 0 0 6.002-2.981.077.077 0 0 0 .032-.054c.5-5.177-.838-9.674-3.549-13.66a.061.061 0 0 0-.031-.03z"/></svg>
-          Discord
-        </a>
+        <a href="https://discord.gg/libertystaterp" class="nav-link discord-btn" target="_blank">Discord</a>
       </div>
-      <button class="nav-toggle" id="navToggle"><span></span><span></span><span></span></button>
     </div>
   </nav>
 
   <section class="page-hero">
-    <div class="page-hero-tag">★ LEGAL CODE ★</div>
-    <h1 class="page-hero-title">自由州法典<br><span>PENAL CODE</span></h1>
-    <p class="page-hero-desc">維護自由州的秩序與正義。點擊章節標題展開詳細條文內容。</p>
+    <div class="page-hero-tag">★ OFFICIAL PENAL CODE ★</div>
+    <h1 class="page-hero-title">自由州法典<br><span>PENAL CODE v1.0</span></h1>
+    <p class="page-hero-desc">編制單位：自由州政府 | 編制日期：2026 4/15</p>
   </section>
 
   <div class="code-section">
-    
-    <!-- 第一章 -->
+    <div class="law-meta">
+      <p>版本：1.0</p>
+      <p>組織：Liberty State RP</p>
+      <p>狀態：正式生效</p>
+    </div>
+
+    <div class="preface">
+      <h2>前言</h2>
+      <p>本件係由自由州政府發佈，用以規定本州所有人之言行舉止，促進公共利益及維持社會秩序，特制定本法典。</p>
+    </div>
+
+    <!-- 第一編：總則 -->
+    <div class="general-section content-block">
+      <h2>第一編、總則</h2>
+      <p>一、本法典旨在確保自由州所有市民公平及維持社會秩序和促進公共利益，亦可以提供行政機關和市民法源依據，確保執法及所有行政流程是否符合規定及犯罪所需付出的責任。</p>
+      
+      <p style="margin-top: 20px;"><strong>二、本法名詞定義如下：</strong></p>
+      <div class="definition-grid">
+        <div class="definition-item"><strong>1. 載具</strong>指汽車、火車、機車、船舶，以及現代無人載具等運輸設備。</div>
+        <div class="definition-item"><strong>2. 駕駛</strong>操縱載具人員。</div>
+        <div class="definition-item"><strong>3. 行政機關</strong>代表自由州從事公共事務，具有單獨法定地位組織。</div>
+        <div class="definition-item"><strong>4. 毒品</strong>具有成癮性、對社會危害性之麻醉藥品與影響精神物質。</div>
+        <div class="definition-item"><strong>5. 管制藥品</strong>限醫藥及科學上使用之成癮性或影響精神之藥品。</div>
+        <div class="definition-item"><strong>6. 武器</strong>包含致命性武器（槍砲彈藥）與非致死性器械。</div>
+        <div class="definition-item"><strong>7. 公共利益</strong>指「不特定多數人」的共同福祉或好處。</div>
+        <div class="definition-item"><strong>8. 社會秩序</strong>指成員間遵循的規範、制度、習俗與價值觀。</div>
+        <div class="definition-item"><strong>9. 財產</strong>具經濟價值、能以貨幣衡量並受法律保護之財富。</div>
+        <div class="definition-item"><strong>10. 公共設施</strong>供公眾使用、服務社會的各類硬體、場所及機構。</div>
+        <div class="definition-item"><strong>11. 公共場合</strong>供不特定多數人自由進出、聚集或共同使用之空間。</div>
+      </div>
+    </div>
+
+    <h2>第二編、分則</h2>
+    <p style="margin-bottom: 20px; color: var(--text-dim);">點擊下方章節以展開詳細法律條文：</p>
+
+    <!-- 第一章：侵害人身罪 -->
     <div class="law-chapter">
       <div class="chapter-header">
-        <h2 class="chapter-title">第一章：公共秩序罪</h2>
+        <h2 class="chapter-title">第一章：侵害人身罪</h2>
         <div class="chapter-toggle">▶</div>
       </div>
       <div class="chapter-body">
         <div class="law-article">
-          <div class="article-num">ARTICLE 1.1</div>
-          <h3 class="article-title">非法集會</h3>
-          <p class="article-content">三人以上為實現共同目的，不遵從執法人員解散命令而聚集者，視為非法集會。情節嚴重者可處以罰鍰或短期監禁。</p>
+          <div class="article-num">ARTICLE 1</div>
+          <h3 class="article-title">一級謀殺 (A級重罪)</h3>
+          <p class="article-content">a. 行為人具備預謀及殺人之直接故意，致人於死者。<br>b. 犯縱火、強盜、竊盜、剝奪他人行動自由、酷刑、性侵、強姦等罪時殺死他人。</p>
         </div>
         <div class="law-article">
-          <div class="article-num">ARTICLE 1.2</div>
-          <h3 class="article-title">妨礙公務</h3>
-          <p class="article-content">以暴力、威脅或其他方式阻礙執法人員執行職務者，處以罰鍰並沒收相關非法所得。</p>
+          <div class="article-num">ARTICLE 2</div>
+          <h3 class="article-title">二級謀殺 (A級重罪)</h3>
+          <p class="article-content">行為人雖無預謀，但具備殺人之未必故意，或因極度魯莽之行為致人於死者。</p>
         </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 1.3</div>
-          <h3 class="article-title">公共場所滋擾</h3>
-          <p class="article-content">在公共場所大聲喧嘩、鬥毆或以其他方式破壞安寧者，執法人員有權將其驅離或帶回詢問。</p>
-        </div>
+        <div class="law-article"><div class="article-num">ARTICLE 3</div><h3 class="article-title">過失殺人 (B級重罪)</h3><p class="article-content">疏於注意導致他人死亡者（如開車撞死人）。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 4</div><h3 class="article-title">謀殺未遂 (B級重罪)</h3><p class="article-content">已著手實施殺人行為，但未產生死亡結果者。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 5</div><h3 class="article-title">威脅與恐嚇 (C級重罪或A級輕罪)</h3><p class="article-content">使他人對其生命、財產或安全產生立即恐懼者。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 11</div><h3 class="article-title">剝奪他人行動自由 (B級重罪)</h3><p class="article-content">違反他人意願，限制其行動空間。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 12</div><h3 class="article-title">執行酷刑 (A級重罪)</h3><p class="article-content">施加極度生理或心理痛苦。</p></div>
       </div>
     </div>
 
-    <!-- 第二章 -->
+    <!-- 第二章：侵害財產罪 -->
     <div class="law-chapter">
       <div class="chapter-header">
-        <h2 class="chapter-title">第二章：暴力犯罪</h2>
+        <h2 class="chapter-title">第二章：侵害財產罪</h2>
+        <div class="chapter-toggle">▶</div>
+      </div>
+      <div class="chapter-body">
+        <div class="law-article"><div class="article-num">ARTICLE 1</div><h3 class="article-title">侵入住宅 (A級輕罪)</h3><p class="article-content">未經許可進入他人居住之建築物（含警局或公家機關）。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 2</div><h3 class="article-title">非法侵入聯邦 (C級重罪)</h3><p class="article-content">未經授權進入政府機關、軍事禁區或受限制設施。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 7</div><h3 class="article-title">強盜罪 (B級重罪)</h3><p class="article-content">以暴力、脅迫或恐嚇手段奪取財物。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 8</div><h3 class="article-title">俠盜獵車手 (C級重罪)</h3><p class="article-content">駕駛非法竊取、奪取或未經授權使用他人載具。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 11</div><h3 class="article-title">詐欺罪 (C級重罪)</h3><p class="article-content">以虛偽事實或欺瞞手段取得他人財產。</p></div>
+      </div>
+    </div>
+
+    <!-- 第三章：破壞善良風俗罪 -->
+    <div class="law-chapter">
+      <div class="chapter-header">
+        <h2 class="chapter-title">第三章：破壞善良風俗罪</h2>
+        <div class="chapter-toggle">▶</div>
+      </div>
+      <div class="chapter-body">
+        <div class="law-article"><div class="article-num">ARTICLE 1</div><h3 class="article-title">賣淫罪 (B級輕罪)</h3><p class="article-content">以性服務換取金錢或利益。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 3</div><h3 class="article-title">性侵罪 (C級重罪)</h3><p class="article-content">未經他人同意進行性接觸。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 4</div><h3 class="article-title">強姦罪 (B級重罪)</h3><p class="article-content">違反他人意願，強行發生性關係。</p></div>
+      </div>
+    </div>
+
+    <!-- 第四章：破壞政府公正罪 -->
+    <div class="law-chapter">
+      <div class="chapter-header">
+        <h2 class="chapter-title">第四章：破壞政府公正罪</h2>
+        <div class="chapter-toggle">▶</div>
+      </div>
+      <div class="chapter-body">
+        <div class="law-article"><div class="article-num">ARTICLE 4</div><h3 class="article-title">故意不表明身分罪 (C級輕罪)</h3><p class="article-content">被扣留或逮捕時，故意不提供姓名、生日等身分證件資訊。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 5</div><h3 class="article-title">偽裝執法人員 (C級重罪)</h3><p class="article-content">非執法人員穿著警服或使用警用設備。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 7</div><h3 class="article-title">賄賂公職人員 (B級重罪)</h3><p class="article-content">提供利益企圖影響公職人員執行職務。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 10</div><h3 class="article-title">脫逃罪 (B級重罪)</h3><p class="article-content">於拘留、逮捕或禁閉期間擅自逃離。</p></div>
+      </div>
+    </div>
+
+    <!-- 第五章：妨害社會秩序罪 -->
+    <div class="law-chapter">
+      <div class="chapter-header">
+        <h2 class="chapter-title">第五章：妨害社會秩序罪</h2>
+        <div class="chapter-toggle">▶</div>
+      </div>
+      <div class="chapter-body">
+        <div class="law-article"><div class="article-num">ARTICLE 2</div><h3 class="article-title">非法集會罪 (C級重罪)</h3><p class="article-content">未經許可於公共場所聚集且具有暴力傾向（不含臨時或偶發性集會）。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 3</div><h3 class="article-title">煽動暴動罪 (B級重罪)</h3><p class="article-content">教唆他人進行暴力破壞或威脅行為。</p></div>
+      </div>
+    </div>
+
+    <!-- 第六章：破壞公共健康罪 (藥物) -->
+    <div class="law-chapter">
+      <div class="chapter-header">
+        <h2 class="chapter-title">第六章：破壞公共健康罪</h2>
         <div class="chapter-toggle">▶</div>
       </div>
       <div class="chapter-body">
         <div class="law-article">
-          <div class="article-num">ARTICLE 2.1</div>
-          <h3 class="article-title">一級謀殺</h3>
-          <p class="article-content">預謀且帶有惡意地非法奪取他人生命。此為極重罪，處以終身監禁且不得假釋，並處以最高額罰鍰。</p>
+          <div class="article-num">ARTICLE 1</div>
+          <h3 class="article-title">持有管制藥品</h3>
+          <div class="sub-article">
+            <strong>A級重罪：</strong> LSD、海洛因、芬太尼、大麻類製品、海洛因等。<br>
+            <strong>A級輕罪：</strong> 安非他命、古柯鹼、冰毒、嗎啡、羥考酮等。<br>
+            <strong>B級/C級輕罪：</strong> 氯胺酮、合成代謝類固醇、莫達非尼、曲馬多等。
+          </div>
         </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 2.2</div>
-          <h3 class="article-title">二級謀殺</h3>
-          <p class="article-content">非預謀但帶有殺意或極度輕率行為導致他人死亡。處以長期監禁。</p>
-        </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 2.3</div>
-          <h3 class="article-title">持械搶劫</h3>
-          <p class="article-content">使用武器強行奪取他人財物。視情節輕重處以 15 至 30 分鐘監禁並處以重罰。</p>
-        </div>
+        <div class="law-article"><div class="article-num">ARTICLE 8</div><h3 class="article-title">持有過量大麻 (A級輕罪)</h3><p class="article-content">超過自用上限（100公克以下）。超過 100公克視為意圖販售及運輸。</p></div>
       </div>
     </div>
 
-    <!-- 第三章 -->
+    <!-- 第七章：車輛規定 -->
     <div class="law-chapter">
       <div class="chapter-header">
-        <h2 class="chapter-title">第三章：財產犯罪</h2>
+        <h2 class="chapter-title">第七章：車輛規定及車輛犯罪</h2>
         <div class="chapter-toggle">▶</div>
       </div>
       <div class="chapter-body">
-        <div class="law-article">
-          <div class="article-num">ARTICLE 3.1</div>
-          <h3 class="article-title">入室竊盜</h3>
-          <p class="article-content">未經許可侵入他人住宅、車輛或商業空間並盜取財物者。</p>
-        </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 3.2</div>
-          <h3 class="article-title">車輛盜竊（Grand Theft Auto）</h3>
-          <p class="article-content">未經車主同意擅自駕駛、奪取他人車輛或相關零件。處以重罰及監禁。</p>
-        </div>
+        <div class="law-article"><div class="article-num">ARTICLE 16</div><h3 class="article-title">速度限制 (違法行為)</h3><p class="article-content">小巷 40 | 市區 60 | 高速 110。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 19</div><h3 class="article-title">酒後駕駛 (DUI)</h3><p class="article-content">呼氣酒精 0.25 mg/L 或 BAC 0.05% 以上即屬 C級重罪。超過 0.55 mg/L 屬 B級重罪。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 23</div><h3 class="article-title">逃避執法人員罪 (B級/A級重罪)</h3><p class="article-content">拒不配合停車。若過程中危險駕駛、造成損害或無視阻車釘，屬 A級重罪。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 30</div><h3 class="article-title">車窗隔熱紙標準 (違法行為)</h3><p class="article-content">前擋透光度 >70% | 前座兩側 >35% | 後座及後擋無限制。</p></div>
       </div>
     </div>
 
-    <!-- 第四章 -->
+    <!-- 第八章：武器裝備 -->
     <div class="law-chapter">
       <div class="chapter-header">
-        <h2 class="chapter-title">第四章：交通法規</h2>
+        <h2 class="chapter-title">第八章：致命武器及裝備限制</h2>
         <div class="chapter-toggle">▶</div>
       </div>
       <div class="chapter-body">
-        <div class="law-article">
-          <div class="article-num">ARTICLE 4.1</div>
-          <h3 class="article-title">超速駕駛</h3>
-          <p class="article-content">超過該路段限制時速。每超過 10km/h 增加罰鍰基數。超過 50km/h 視為危險駕駛，得扣留車輛。</p>
-        </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 4.2</div>
-          <h3 class="article-title">酒後/毒後駕駛 (DUI)</h3>
-          <p class="article-content">血液酒精濃度超過標準或受藥物影響駕駛者。處以吊銷執照 24 小時、高額罰鍰並即刻監禁。</p>
-        </div>
-        <div class="law-article">
-          <div class="article-num">ARTICLE 4.3</div>
-          <h3 class="article-title">非法非法改裝</h3>
-          <p class="article-content">車輛改裝超出安全規範或噪音限制，執法人員有權責令限期改善或禁止上路。</p>
-        </div>
+        <div class="law-article"><div class="article-num">ARTICLE 3</div><h3 class="article-title">持有非法武器 (B級/A級重罪)</h3><p class="article-content">持有全自動武器、爆炸物、非法改裝槍械。</p></div>
+        <div class="law-article"><div class="article-num">ARTICLE 5</div><h3 class="article-title">隨意發射武器罪 (C級重罪)</h3><p class="article-content">於非合法靶場或非正當防衛下開火。</p></div>
       </div>
     </div>
 
-    <!-- 更多章節可依此類推 -->
-    <div class="content-block" style="margin-top: 40px; text-align: center;">
-      <p>※ 法典將根據市議會決議不定期更新 ※</p>
-      <p>如有任何法律相關問題，請聯絡自由州司法部或尋求律師諮詢。</p>
+    <!-- 更多章節 (11章) 簡略列出... -->
+    <div class="law-chapter">
+      <div class="chapter-header">
+        <h2 class="chapter-title">第十一章：釣魚與資源保護</h2>
+        <div class="chapter-toggle">▶</div>
+      </div>
+      <div class="chapter-body">
+        <div class="law-article"><div class="article-num">ARTICLE 3</div><h3 class="article-title">自然資源保護 (B級輕罪)</h3><p class="article-content">禁止捕撈鯊魚、鯨魚、海豚、海龜等保育類。普通魚類長度須 >20cm。</p></div>
+      </div>
+    </div>
+
+    <!-- 第三編：附則 -->
+    <div class="general-section content-block" style="margin-top: 50px;">
+      <h2>第三編、附則</h2>
+      <ul class="rules-list">
+        <li><strong>1. 不溯及既往：</strong> 發生於法典生效前者不適用處分。</li>
+        <li><strong>2. 修正程序：</strong> 須經行政委員會審議、州長簽署，公告 24 小時後執行。</li>
+        <li><strong>3. 累犯加重：</strong> 30日內再犯相同罪名提升處罰等級一級。</li>
+        <li><strong>4. 自首減刑：</strong> 主動投案或積極配合偵查得減輕 20% 至 50% 刑責。</li>
+        <li><strong>5. 正當防衛：</strong> 為了保護生命、財產面臨不法侵害時，對等反擊行為不予起訴。</li>
+      </ul>
+    </div>
+
+    <div style="text-align: center; margin-top: 40px; color: var(--gold);">
+      <p>自由州政府 官方發佈</p>
+      <p>Liberty State RP - 維持秩序，守護正義。</p>
     </div>
 
   </div>
@@ -150,15 +251,8 @@
         <span class="logo-text">LIBERTY<span class="logo-state">STATE</span></span>
         <span class="logo-zh">自由州</span>
       </div>
-      <div class="footer-links">
-        <a href="index.html">首頁</a>
-        <a href="city.html">城市背景</a>
-        <a href="code.html">法典</a>
-        <a href="rules.html">伺服器規則</a>
-        <a href="https://discord.gg/libertystaterp" target="_blank">Discord</a>
-      </div>
       <div class="footer-bottom">
-        <p>© 2025 自由州 Liberty State. All rights reserved.</p>
+        <p>© 2026 自由州 Liberty State. All rights reserved.</p>
         <p class="footer-tagline">West Coast Finest RP Experience ✦ San Andreas Style</p>
       </div>
     </div>
